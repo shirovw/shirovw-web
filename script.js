@@ -1,5 +1,5 @@
 const linkPool = [
-  { iconFile: "latest.svg", url: "https://shirovw.fanlink.tv/blisspill" },
+  { iconFile: "latest.svg", url: "https://soundcloud.com/shirovw/forever" },
   { iconFile: "show.svg", url: "upcomingshows" },
   { iconFile: "sphv.svg", url: "https://splitheaven.org" },
   { iconFile: "ig.svg", url: "https://instagram.com/shirovw_" },
@@ -114,7 +114,6 @@ const mikuPhrases = [
     "OPEN UP THE FUCKING PIT !!!!!!!!!!!!!!!!!!!!!!!!!!",
     "I love split:heaven",
     "jane remover glass break sfx.wav",
-    "am koxkr jffwovf",
     "htioauhh zaszzbnxx hrfdbeu",
     "the key to happiness is strong zero #confirmed",
     "ura yaha",
@@ -140,6 +139,7 @@ const mikuPhrases = [
     "this is like the minecraft menu splash text but less witty and funny",
     "stop clicking me and click somewhere else bruh my links are there",
     "sooooooo what do you think of the website ........",
+    "stream it takes forever",
     "stream bliss pill",
     "stream clover",
     "stream make believe",
